@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../lab6/style.css">
+    <link rel="stylesheet" href="../lab6/order.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../lab6/print.css" media="print">
+    <script src="api.js" defer></script>
+    <script src="dishes.js" defer></script>
+    <script src="render-menu.js" defer></script>
+    <script src="filters.js" defer></script>
+    <script src="combos.js" defer></script>
+    <script src="cart.js" defer></script>
+    <script src="order.js" defer></script>
+    <title>RuTea - Собрать заказ</title>
+</head>
+<body>
+    <header>
+        <h1>RuTea</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="index.html#about-us">О нас</a>
+            <a href="index.html#reviews">Отзывы</a>
+            <a class="active" href="order.html">Собрать заказ</a>
+            <a href="checkout.html">Оформить заказ</a>
+            <a href="orders.html">Заказы</a>
+            <a href="#shop-footer">Контакты</a>
+        </nav>
+    </header>
+    <main class="lunch-main">
+        <h2 class="page-title">Собрать заказ</h2>
+        <section class="combos-section" aria-labelledby="combos-title">
+            <h2 id="combos-title">Доступные для заказа комбо</h2>
+            <ul class="combos"></ul>
+        </section>
+        <section class="menu-section" data-category="soup">
+            <h2>Супы</h2>
+            <div class="filters" aria-label="Фильтры: супы">
+                <button type="button" class="filter-button" data-kind="fish" aria-pressed="false">рыбный</button>
+                <button type="button" class="filter-button" data-kind="meat" aria-pressed="false">мясной</button>
+                <button type="button" class="filter-button" data-kind="veg" aria-pressed="false">вегетарианский</button>
+            </div>
+            <div class="dishes"></div>
+        </section>
+        <section class="menu-section" data-category="main">
+            <h2>Главные блюда</h2>
+            <div class="filters" aria-label="Фильтры: главные блюда">
+                <button type="button" class="filter-button" data-kind="savory" aria-pressed="false">несладкая выпечка</button>
+                <button type="button" class="filter-button" data-kind="meat" aria-pressed="false">с мясом</button>
+            </div>
+            <div class="dishes"></div>
+        </section>
+        <section class="menu-section" data-category="starter">
+            <h2>Салаты и стартеры</h2>
+            <div class="filters" aria-label="Фильтры салатов и стартеров">
+                <button type="button" class="filter-button" data-kind="fish" aria-pressed="false">рыбный</button>
+                <button type="button" class="filter-button" data-kind="meat" aria-pressed="false">мясной</button>
+                <button type="button" class="filter-button" data-kind="veg" aria-pressed="false">вегетарианский</button>
+            </div>
+            <div class="dishes"></div>
+        </section>
+        <section class="menu-section" data-category="drink">
+            <h2>Напитки (чай)</h2>
+            <div class="filters" aria-label="Фильтры: чай и другие напитки">
+                <button type="button" class="filter-button" data-kind="classic" aria-pressed="false">классический</button>
+                <button type="button" class="filter-button" data-kind="flavored" aria-pressed="false">с добавками</button>
+                <button type="button" class="filter-button" data-kind="milk" aria-pressed="false">с молоком</button>
+                <button type="button" class="filter-button" data-kind="floral" aria-pressed="false">цветочный</button>
+                <button type="button" class="filter-button" data-kind="oolong" aria-pressed="false">улун</button>
+            </div>
+            <div class="dishes"></div>
+        </section>
+        <section class="menu-section" data-category="dessert">
+            <h2>Десерты</h2>
+            <div class="filters" aria-label="Фильтры десертов">
+                <button type="button" class="filter-button" data-kind="small" aria-pressed="false">маленькая порция</button>
+                <button type="button" class="filter-button" data-kind="medium" aria-pressed="false">средняя порция</button>
+                <button type="button" class="filter-button" data-kind="large" aria-pressed="false">большая порция</button>
+            </div>
+            <div class="dishes"></div>
+        </section>
+        <template id="dish-template">
+            <div class="dish" data-dish="">
+                <img class="dish-image" src="" alt="">
+                <p class="dish-price"></p>
+                <p class="dish-name"></p>
+                <p class="dish-weight"></p>
+                <button type="button" aria-pressed="false">Добавить</button>
+            </div>
+        </template>
+        <div class="checkout-panel" hidden>
+            <div aria-live="polite">
+                <p>Стоимость заказа: <strong class="order-total-value">0 ₽</strong></p>
+                <p class="checkout-hint"></p>
+            </div>
+            <a role="link" aria-disabled="true" tabindex="-1">Перейти к оформлению</a>
+        </div>
+    </main>
+    <footer id="shop-footer">
+        <ul>
+            <li>Телефон: <a href="tel:+79777777777">+79777777777</a></li>
+            <li>Электронная почта для связи: <a href="mailto:contact@rutea.onion">contact@rutea.onion</a></li>
+            <li>Адрес: 107031, г. Москва, ул. Большая Лубянка, д. 1</li>
+        </ul>
+    </footer>
+</body>
+</html>
