@@ -80,7 +80,6 @@ function actionButton(action, label, order) {
     button.dataset.action = action;
     button.title = label;
     button.setAttribute('aria-label', label + ' заказа №' + order.id);
-    // Разметка иконок постоянна; данные API выводятся только через textContent.
     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + icons[action] + '</svg>';
     button.addEventListener('click', () => openOrder(action, order));
     return button;
