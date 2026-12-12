@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RuTea — доставка бизнес-ланчей</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="landing.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="api.js" defer></script>
+    <script src="feedback.js" defer></script>
+</head>
+<body>
+    <header class="border-bottom bg-white">
+        <nav class="navbar navbar-expand-lg" aria-label="Основная навигация">
+            <div class="container py-2">
+                <a class="navbar-brand fw-bold text-success fs-3" href="index.html">RuTea</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about-us">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#advantages">Преимущества</a></li>
+                        <li class="nav-item"><a class="nav-link" href="checkout.html">Оформить заказ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#shop-footer">Контакты</a></li>
+                        <li class="nav-item mt-2 mt-lg-0"><a class="btn btn-success" href="order.html">Собрать ланч</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about-us" class="bg-success-subtle py-5">
+            <div class="container py-lg-5">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-12 col-lg-6">
+                        <p class="text-success-emphasis fw-medium mb-3">Доставка по Москве · 7:00–23:00</p>
+                        <h1 class="display-4 fw-bold mb-4">RuTea — вкусный обед без лишних хлопот</h1>
+                        <p class="lead mb-4">Доставляем бизнес-ланчи домой и в офис. Выбирайте любимые супы, салаты, сытные блюда, десерты и чай, а мы привезём ваш обед к удобному времени.</p>
+                        <div class="d-grid gap-2 d-sm-flex">
+                            <a href="order.html" class="btn btn-success btn-lg">Собрать ланч</a>
+                            <a href="#advantages" class="btn btn-outline-success btn-lg">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="row g-2 g-md-3">
+                            <div class="col-12">
+                                <img class="img-fluid w-100 rounded-4 shadow-sm hero-photo" src="../lab6/images/starter-chicken.jpg" alt="Сэндвич с курицей из меню RuTea" width="600" height="360">
+                            </div>
+                            <div class="col-6">
+                                <img class="img-fluid w-100 rounded-4 hero-small" src="../lab6/images/starter-caprese.jpg" alt="Салат капрезе" width="300" height="180">
+                            </div>
+                            <div class="col-6">
+                                <img class="img-fluid w-100 rounded-4 hero-small" src="../lab6/images/tea.jpg" alt="Чай к обеду" width="300" height="180">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advantages" class="py-5">
+            <div class="container py-lg-3">
+                <h2 class="fw-bold text-center mb-3">Почему выбирают RuTea</h2>
+                <p class="text-body-secondary text-center mb-5">Всё необходимое для удобного обеденного перерыва.</p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 border-0 bg-body-tertiary">
+                            <div class="card-body p-4">
+                                <span class="d-inline-block rounded-circle bg-success text-white fw-bold px-3 py-2 mb-3" aria-hidden="true">01</span>
+                                <h3 class="h5 fw-bold">Ланч на ваш вкус</h3>
+                                <p class="mb-0 text-body-secondary">Собирайте собственное комбо из супов, основных блюд, салатов, напитков и десертов.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 border-0 bg-body-tertiary">
+                            <div class="card-body p-4">
+                                <span class="d-inline-block rounded-circle bg-success text-white fw-bold px-3 py-2 mb-3" aria-hidden="true">02</span>
+                                <h3 class="h5 fw-bold">Удобная доставка</h3>
+                                <p class="mb-0 text-body-secondary">Закажите обед как можно скорее или выберите время доставки с 7:00 до 23:00.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 border-0 bg-body-tertiary">
+                            <div class="card-body p-4">
+                                <span class="d-inline-block rounded-circle bg-success text-white fw-bold px-3 py-2 mb-3" aria-hidden="true">03</span>
+                                <h3 class="h5 fw-bold">Понятная стоимость</h3>
+                                <p class="mb-0 text-body-secondary">Цены видны в меню, а итоговая сумма рассчитывается при выборе блюд.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-body-tertiary" aria-labelledby="menu-title">
+            <div class="container">
+                <h2 id="menu-title" class="fw-bold text-center mb-4">Что можно заказать</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 shadow-sm">
+                            <img src="../lab6/images/soups/pumpkin.svg" class="card-img-top menu-photo" alt="Тыквенный крем-суп" loading="lazy">
+                            <div class="card-body"><h3 class="h5">Тыквенный крем-суп</h3><p class="text-body-secondary mb-0">300 г · 270 ₽</p></div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 shadow-sm">
+                            <img src="../lab6/images/pastry-cheese.jpg" class="card-img-top menu-photo" alt="Слойка с сыром" loading="lazy">
+                            <div class="card-body"><h3 class="h5">Слойка с сыром</h3><p class="text-body-secondary mb-0">Сытное дополнение к обеду</p></div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 shadow-sm">
+                            <img src="../lab6/images/grey.jpg" class="card-img-top menu-photo" alt="Чашка чая Эрл Грей" loading="lazy">
+                            <div class="card-body"><h3 class="h5">Эрл Грей с бергамотом</h3><p class="text-body-secondary mb-0">400 мл · 180 ₽</p></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 text-white bg-success" aria-labelledby="cta-title">
+            <div class="container py-lg-3">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-8 text-center text-lg-start">
+                        <h2 id="cta-title" class="fw-bold mb-2">Пора на обед!</h2>
+                        <p class="lead mb-0">Выберите блюда, соберите подходящее комбо и оформите доставку.</p>
+                    </div>
+                    <div class="col-12 col-lg-4 d-grid d-sm-flex justify-content-sm-center justify-content-lg-end">
+                        <a class="btn btn-light btn-lg text-success-emphasis fw-medium" href="order.html">Собрать ланч</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop-footer" class="py-5" aria-labelledby="contact-title">
+            <div class="container py-lg-3">
+                <div class="row g-5">
+                    <div class="col-12 col-lg-5">
+                        <h2 id="contact-title" class="fw-bold mb-3">Свяжитесь с нами</h2>
+                        <p class="text-body-secondary">Есть вопросы о меню или доставке? Напишите нам.</p>
+                        <address class="mb-0">
+                            <p class="mb-2"><strong>Телефон:</strong> <a class="link-success" href="tel:+79777777777">+7 (977) 777-77-77</a></p>
+                            <p class="mb-2"><strong>Почта:</strong> <a class="link-success text-break" href="mailto:contact@rutea.onion">contact@rutea.onion</a></p>
+                            <p class="mb-2"><strong>Адрес:</strong> 107031, г. Москва, ул. Большая Лубянка, д. 1</p>
+                            <p class="mb-0"><strong>Доставка:</strong> по Москве с 7:00 до 23:00</p>
+                        </address>
+                    </div>
+                    <div class="col-12 col-lg-7">
+                        <div class="card bg-body-tertiary border-0">
+                            <div class="card-body p-3 p-md-4">
+                                <h3 class="h4 fw-bold mb-3">Обратная связь</h3>
+                                <form id="feedback-form" method="post">
+                                    <div class="row g-3">
+                                        <div class="col-12 col-md-6">
+                                            <label for="feedback-name" class="form-label">Ваше имя</label>
+                                            <input id="feedback-name" name="name" class="form-control" type="text" autocomplete="name" maxlength="100" required>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <label for="feedback-email" class="form-label">Email</label>
+                                            <input id="feedback-email" name="email" class="form-control" type="email" autocomplete="email" maxlength="254" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="feedback-message" class="form-label">Сообщение</label>
+                                            <textarea id="feedback-message" name="message" class="form-control" rows="5" maxlength="2000" required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <button class="btn btn-success" type="submit">Отправить сообщение</button>
+                                        </div>
+                                    </div>
+                                    <p id="feedback-status" class="mt-3 mb-0" role="status" aria-live="polite"></p>
+                                    <noscript><p>Для отправки сообщения включите JavaScript.</p></noscript>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top bg-body-tertiary py-4">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+            <span class="fw-bold text-success">RuTea</span>
+            <span class="text-body-secondary">Доставка бизнес-ланчей</span>
+            <a class="link-success" href="#about-us">Наверх ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

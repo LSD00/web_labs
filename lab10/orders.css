@@ -1,0 +1,75 @@
+.history-table-wrap { overflow-x: auto; }
+.history-table { min-width: 760px; table-layout: auto; }
+.history-table th, .history-table td { vertical-align: middle; }
+.history-table th:nth-child(1), .history-table td:nth-child(1),
+.history-table th:nth-child(n+4), .history-table td:nth-child(n+4) { text-align: center; }
+.history-table td:nth-child(2), .history-table td:nth-child(4) { white-space: nowrap; }
+.history-table td:nth-child(3) { min-width: 190px; }
+.history-table td:nth-child(5) { min-width: 150px; }
+.history-table td:last-child { min-width: 170px; }
+.history-table[hidden], [hidden] { display: none !important; }
+.history-notice, .history-error { margin: 0 0 12px; overflow-wrap: anywhere; }
+.history-notice:empty, .history-error:empty { display: none; }
+.history-notice { color: #2c5234; }
+.history-notice.is-error, .history-error { color: #a52a25; }
+#history-state { margin-bottom: 12px; }
+.history-actions { display: flex; justify-content: center; gap: 5px; flex-wrap: wrap; }
+.history-action {
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: transparent;
+    color: #2c5234;
+    font-size: 19px;
+    line-height: 1;
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.history-action svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.history-action:hover, .history-action:focus-visible { background: #e6eee8; border-color: #2c5234; }
+.history-action[data-action="delete"] { color: #a52a25; }
+.history-action[data-action="delete"]:hover { background: #f9e7e5; border-color: #a52a25; }
+.history-dialog {
+    width: min(620px, calc(100% - 28px));
+    max-height: calc(100% - 32px);
+    margin: auto;
+    padding: 22px;
+    border: 0;
+    border-radius: 12px;
+    color: #2d2d2d;
+    background: #fff;
+    box-shadow: 0 8px 28px #0003;
+    overflow: auto;
+}
+.history-dialog::backdrop { background: rgba(0, 0, 0, .46); }
+#delete-dialog { width: min(450px, calc(100% - 28px)); }
+.history-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #ddd; padding-bottom: 12px; }
+.history-dialog-header h2 { font-size: 20px; margin: 0; }
+.history-close { border: 0; background: transparent; font-size: 27px; line-height: 1; cursor: pointer; color: #555; padding: 4px; }
+.history-dialog-body { padding: 15px 0; }
+.history-dialog-body h3, .history-comment-label { font-size: 16px; font-weight: 700; margin: 14px 0 7px; display: block; }
+.history-details, .history-fields { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(0, 1.35fr); gap: 7px 12px; align-items: start; }
+.history-details dt { font-weight: 500; }
+.history-details dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.history-comment { white-space: pre-wrap; overflow-wrap: anywhere; }
+.history-fields input:not([type="radio"]), .history-dialog textarea {
+    width: 100%; min-width: 0; border: 1px solid #aaa; border-radius: 5px; padding: 7px 9px; font: inherit;
+}
+.history-dialog textarea { resize: vertical; }
+.history-radio { display: flex; gap: 6px; align-items: center; }
+.history-dialog-actions { display: flex; justify-content: flex-end; gap: 10px; padding-top: 14px; border-top: 1px solid #ddd; }
+.history-button { font: inherit; cursor: pointer; border: 0; border-radius: 8px; padding: 9px 17px; background: #ececec; color: #252525; }
+.history-button.primary { background: #2c5234; color: #fff; }
+.history-button.danger { background: #a52a25; color: #fff; }
+.history-button:disabled, .history-close:disabled { opacity: .6; cursor: wait; }
+.history-error { margin: 10px 0 0; }
+@media (max-width: 480px) {
+    .history-dialog { padding: 16px; }
+    .history-fields { grid-template-columns: 1fr; gap: 4px; }
+    .history-fields > label, .history-fields > span { margin-top: 6px; }
+    .history-table { min-width: 760px; }
+}
+@media print { .history-table { min-width: 0; } .history-table th:last-child, .history-table td:last-child { display: none; } }
